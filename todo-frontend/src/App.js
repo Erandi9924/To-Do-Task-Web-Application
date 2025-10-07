@@ -18,16 +18,16 @@ function App() {
   return (
     <div className="App">
       <div className="main-layout">
-        {/* Left side - Add Task */}
+        
         <div className="left-panel">
           <h2>Add a Task</h2>
           <TaskForm onAddTask={addTask} />
         </div>
 
-        {/* Divider */}
+        
         <div className="divider"></div>
 
-        {/* Right side - Task List */}
+       
         <div className="right-panel">
           <TaskList tasks={tasks} onDone={markDone} />
         </div>

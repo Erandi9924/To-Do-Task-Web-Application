@@ -8,7 +8,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// ✅ Create task
+
 app.post("/api/tasks", async (req, res) => {
   const { title, description } = req.body;
   try {
@@ -23,7 +23,7 @@ app.post("/api/tasks", async (req, res) => {
   }
 });
 
-// ✅ Get last 5 uncompleted tasks
+
 app.get("/api/tasks", async (req, res) => {
   try {
     const [rows] = await pool.query(
@@ -36,7 +36,7 @@ app.get("/api/tasks", async (req, res) => {
   }
 });
 
-// ✅ Mark task as done
+
 app.put("/api/tasks/:id/done", async (req, res) => {
   const { id } = req.params;
   try {
